@@ -42,6 +42,7 @@ A curated list of links for people using Codex web, the browser-hosted version o
 - Codex CLI - Terminal surface; shares rate limits with the web per the announcement. See the developer docs.
 - Codex IDE integration - Editor surface; also on the shared limit pool. See the developer docs.
 - [Import to ChatGPT](https://chatgpt.com/import-to-chatgpt/) - Bringing existing work into ChatGPT.
+- [Super Agent](https://super-agent.team/) - Runs Codex and Claude Code on your own Mac and Windows computers, so you can hand off coding tasks from web, WeChat or Telegram; free plan available.
 
 ## Alternatives
 
